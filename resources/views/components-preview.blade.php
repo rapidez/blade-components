@@ -29,10 +29,12 @@
                 <div class="flex flex-col gap-y-2">
                     <x-rapidez::button.primary>Primary</x-rapidez::button.primary>
                     <x-rapidez::button.primary disabled>Primary disabled</x-rapidez::button.primary>
+                    <x-rapidez::button.primary aria-disabled="true">Primary loading</x-rapidez::button.primary>
                 </div>
                 <div class="flex flex-col gap-y-2">
                     <x-rapidez::button.secondary>Secondary</x-rapidez::button.secondary>
                     <x-rapidez::button.secondary disabled>Secondary disabled</x-rapidez::button.secondary>
+                    <x-rapidez::button.secondary aria-disabled="true">Secondary loading</x-rapidez::button.secondary>
                 </div>
             </div>
 
@@ -48,10 +50,12 @@
                 <div class="flex flex-col gap-y-2">
                     <x-rapidez::button>Default button</x-rapidez::button>
                     <x-rapidez::button disabled>Default button disabled</x-rapidez::button>
+                    <x-rapidez::button aria-disabled="true">Default button loading</x-rapidez::button>
                 </div>
                 <div class="flex flex-col gap-y-2">
                     <x-rapidez::button.outline>Outline</x-rapidez::button.outline>
                     <x-rapidez::button.outline disabled>Outline disabled</x-rapidez::button.outline>
+                    <x-rapidez::button.outline aria-disabled="true">Outline loading</x-rapidez::button.outline>
                 </div>
             </div>
 
@@ -66,6 +70,7 @@
                 <div class="flex flex-col gap-y-2">
                     <x-rapidez::button.conversion>Conversion</x-rapidez::button.conversion>
                     <x-rapidez::button.conversion disabled>Conversion disabled</x-rapidez::button.conversion>
+                    <x-rapidez::button.conversion aria-disabled="true">Conversion loading</x-rapidez::button.conversion>
                 </div>
                 <div class="flex gap-x-4">
                     <div class="flex items-center gap-2">
@@ -90,6 +95,7 @@
                 <div class="flex flex-col gap-y-2">
                     <x-rapidez::button.link>Link</x-rapidez::button.link>
                     <x-rapidez::button.link disabled>Link disabled</x-rapidez::button.link>
+                    <x-rapidez::button.link aria-disabled="true">Link loading</x-rapidez::button.link>
                 </div>
                 <div class="flex flex-col gap-y-2">
                     <x-rapidez::button.link>
@@ -126,6 +132,10 @@
                         <x-rapidez::label>Input</x-rapidez::label>
                         <x-rapidez::input class="disabled:border-muted disabled:bg-muted disabled:text-muted" disabled />
                     </label>
+                    <label>
+                        <x-rapidez::label>Input loading</x-rapidez::label>
+                        <x-rapidez::input aria-disabled="true" />
+                    </label>
                 </div>
                 <div class="flex flex-col gap-y-4">
                     <x-rapidez::input.textarea />
@@ -140,6 +150,10 @@
                     <label>
                         <x-rapidez::label>Textarea</x-rapidez::label>
                         <x-rapidez::input.textarea class="disabled:border-muted disabled:bg-muted disabled:text-muted" disabled />
+                    </label>
+                    <label>
+                        <x-rapidez::label>Textarea loading</x-rapidez::label>
+                        <x-rapidez::input.textarea aria-disabled="true" />
                     </label>
                 </div>
             </div>
@@ -173,6 +187,12 @@
                             <option>Option</option>
                         </x-rapidez::input.select>
                     </label>
+                    <label>
+                        <x-rapidez::label>Select loading</x-rapidez::label>
+                        <x-rapidez::input.select aria-disabled="true">
+                            <option>Option</option>
+                        </x-rapidez::input.select>
+                    </label>
                 </div>
                 <div class="flex flex-col gap-y-8 lg:gap-y-14">
                     <div class="flex flex-col gap-y-4">
@@ -186,6 +206,9 @@
                         <x-rapidez::input.checkbox class="disabled:border-muted disabled:bg-muted disabled:text-muted" disabled>
                             Checkbox
                         </x-rapidez::input.checkbox>
+                        <x-rapidez::input.checkbox aria-disabled="true">
+                            Checkbox loading
+                        </x-rapidez::input.checkbox>
                     </div>
                     <div class="flex flex-col gap-y-4">
                         <x-rapidez::input.radio.base />
@@ -197,6 +220,9 @@
                         </x-rapidez::input.radio>
                         <x-rapidez::input.radio class="disabled:border-muted disabled:bg-muted disabled:text-muted" disabled>
                             Radio
+                        </x-rapidez::input.radio>
+                        <x-rapidez::input.radio aria-disabled="true">
+                            Radio loading
                         </x-rapidez::input.radio>
                     </div>
                 </div>
