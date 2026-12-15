@@ -1,6 +1,12 @@
 # Changelog 
 
-[Unreleased changes](https://github.com/rapidez/blade-components/compare/3.2.0...3.2.0)
+[Unreleased changes](https://github.com/rapidez/blade-components/compare/3.3.0...3.3.0)
+## [3.3.0](https://github.com/rapidez/blade-components/releases/tag/3.3.0) - 2026-12-15
+
+### Changed
+
+- Use details/summary for the mobile accordion (#55)
+
 ## [3.2.0](https://github.com/rapidez/blade-components/releases/tag/3.2.0) - 2026-11-17
 
 ### Added
